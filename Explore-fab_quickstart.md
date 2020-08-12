@@ -3,9 +3,7 @@ Use this page to explore fab_quickstart, the command line utility to generate fa
 The `faq_quickstart` project contains 2 main folders ([see the wiki for a screen shot]):(https://github.com/valhuber/fab-quickstart/wiki):
 1. `nw`: is a fab project for a sqlite version northwind (nw), for illustration and testing.
 It was built using the [QuickStart procedure](https://github.com/valhuber/fab-quickstart/wiki).
-1. `fab_quickstart` code; 2 main files, both of which are executable as described below.
-   1. The main code is `fab_quickstart/base.py`.
-   1. CLI code is `fab_quickstart/cli.py`
+1. `fab_quick_start_util/fab_quick_start.py` code
 
 
 ## Pre Reqs
