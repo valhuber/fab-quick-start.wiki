@@ -98,9 +98,10 @@ python3 setup.py sdist bdist_wheel
 python3 -m twine upload  --skip-existing --repository testpypi dist/*
 ```
 
-To install (beware - may require 15 mins until new version is active.  You may want to `pip uninstall fab-quickstart` before the upload to be sure you have the latest.)
+To install (beware - may require 15 mins until new version is active.
 ```
 source venv/bin/activate
+pip uninstall fab-quickstart
 pip install -i https://test.pypi.org/simple/ fab-quick-start
 cd nw-app
 val@valMbp nw-app % fab-quick-start --help
