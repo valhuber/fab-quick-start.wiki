@@ -20,13 +20,13 @@ To get started, you will need:
 ## Project Installation
 Get the project:
 ```
-git clone https://github.com/valhuber/fab-quickstart.git
+git clone https://github.com/valhuber/fab-quick-start.git
 ```
 
 In VSCode Python Debug Console:
 
 ```
-cd fab_quickstart
+cd fab-quick-start
 virtualenv venv
 # windows: .\venv\Scripts\activate
 source venv/bin/activate
@@ -41,14 +41,12 @@ Note: Windows Powershell requires privileges as described [here](https://docs.mi
 ## Generate views.py
 
 Then, in VSCode, select Launch Config: `Python: Run Current File`,
-and run any of:
-* `fab_quickstart/cli.py`, or
-* `fab_quickstart/base.py`
+for the file ```fab_quick_start.py```
 
 Or, in a terminal window:
 ```
 cd nw-app
-python ../fab_quickstart/cli.py
+python ../fab_quick_start_util/fab_quick_start.py
 ```
 
 Copy the console output over the `nw-app/app/views.py` file.
@@ -66,13 +64,13 @@ Login as `admin`, `p`
 
 
 ## Deploy to Pypi
-Since fab-quickstart is normally run via the command line, we must deploy to the PyPi site.
+Since ```fab-quick-start``` is normally run via the command line, we must deploy to the PyPi site.
 
 Using [this reference](https://packaging.python.org/tutorials/packaging-projects/)...
 
 Acquire the setup software (initial, 1-time setup):
 ```
-cd fab_quickstart
+cd fab-quick-start
 deactivate
 python setup.py install
 python3 -m pip install --user --upgrade twine
@@ -83,7 +81,7 @@ Creating the `dist`, **first time**
 Get a [Saved API Key](https://test.pypi.org/manage/account/#api-tokens)
 
 ```
-cd fab_quickstart
+cd fab-quick-start
 deactivate
 python3 setup.py sdist bdist_wheel
 # verify this produced the dist folder; next command uploads to test Pypi
