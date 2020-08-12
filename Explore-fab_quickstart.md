@@ -93,6 +93,7 @@ To **re-upload:**
 1. Delete the `dist` folder (and `build`, and `.egg`)
 2. Alter the version number in `__init__`
 ```
+deactivate
 python3 setup.py sdist bdist_wheel
 python3 -m twine upload  --skip-existing --repository testpypi dist/*
 ```
