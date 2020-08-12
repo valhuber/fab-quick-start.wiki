@@ -101,9 +101,9 @@ python3 -m twine upload  --skip-existing --repository testpypi dist/*
 
 To install (beware - may require 15 mins until new version is active.  You may want to `pip uninstall fab-quickstart` before the upload to be sure you have the latest.)
 ```
-pip install -i https://test.pypi.org/simple/ FAB-Quickstart
+pip install -i https://test.pypi.org/simple/ fab-quick-start
 cd nw-app
-val@valMbp nw-app % fab-quickstart --help
+val@valMbp nw-app % fab-quick-start --help
 ```
 
 Currently failing:
