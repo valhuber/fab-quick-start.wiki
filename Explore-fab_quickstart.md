@@ -83,8 +83,9 @@ Creating the `dist`, **first time**
 Get a [Saved API Key](https://test.pypi.org/manage/account/#api-tokens)
 
 ```
-python3 setup.py sdist bdist_wheel  # verify this produces the dist folder
-python3 -m twine upload --repository testpypi dist/*  # upload to test Pypi
+python3 setup.py sdist bdist_wheel
+# verify this produced the dist folder; next command uploads to test Pypi
+python3 -m twine upload --repository testpypi dist/*
 ```
 User is `__token__`, pwd is **Saved API Key** (from above).
 
@@ -101,7 +102,7 @@ python3 -m twine upload  --skip-existing --repository testpypi dist/*
 To install (beware - may require 15 mins until new version is active.  You may want to `pip uninstall fab-quickstart` before the upload to be sure you have the latest.)
 ```
 pip install -i https://test.pypi.org/simple/ FAB-Quickstart
-cd nw-app  # as appropriate
+cd nw-app
 val@valMbp nw-app % fab-quickstart --help
 ```
 
