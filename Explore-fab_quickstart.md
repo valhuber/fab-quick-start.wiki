@@ -108,11 +108,10 @@ val@valMbp nw-app % fab-quick-start --help
 
 Currently failing:
 ```
+(venv) val@valMbp fab-quick-start % fab-quick-start
 Traceback (most recent call last):
-  File "/Users/val/.pyenv/versions/3.8.3/bin/fab-quickstart", line 6, in <module>
-    from fab_quickstart.cli import start
-  File "/Users/val/.pyenv/versions/3.8.3/lib/python3.8/site-packages/fab_quickstart/cli.py", line 2, in <module>
-    from base import FabQuickStart
-ModuleNotFoundError: No module named 'base'
-val@valMbp nw-app % 
+  File "/Users/val/python/vscode/fab-quick-start/venv/bin/fab-quick-start", line 5, in <module>
+    from fab_quick_start_util import start
+ImportError: cannot import name 'start' from 'fab_quick_start_util' (/Users/val/python/vscode/fab-quick-start/venv/lib/python3.8/site-packages/fab_quick_start_util/__init__.py)
+(venv) val@valMbp fab-quick-start % 
 ```
