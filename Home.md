@@ -87,7 +87,7 @@ to create the `views.py` file from the `models.py` file:
 
 ```
 pip install -i https://test.pypi.org/simple/ fab-quick-start
-fab-quick-start  # fix broken, use temp below
+fab-quick-start
 ```
 Copy the console output to your `nw-app/views.py` file.
 
