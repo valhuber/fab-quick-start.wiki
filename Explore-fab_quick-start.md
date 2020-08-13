@@ -1,6 +1,6 @@
 Use this page to explore fab_quickstart, the command line utility to generate fab `views.py` files.
 
-The `faq_quick-start` project contains 2 main folders ([see the wiki for a screen shot]):(https://github.com/valhuber/fab-quick-start/wiki):
+The `faq_quick-start` project contains 2 main folders - [see the wiki for a screen shot]:(https://github.com/valhuber/fab-quick-start/wiki):
 1. `nw`: is a fab project for a sqlite version northwind (nw), for illustration and testing.
 It was built using the [QuickStart procedure](https://github.com/valhuber/fab-quick-start/wiki).
 1. `fab_quick_start_util/fab_quick_start.py` code
