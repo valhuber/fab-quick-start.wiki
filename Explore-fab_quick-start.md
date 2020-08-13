@@ -2,7 +2,7 @@ Use this page to explore fab_quickstart, the command line utility to generate fa
 
 The `faq_quick-start` project contains 2 main folders ([see the wiki for a screen shot]):(https://github.com/valhuber/fab-quick-start/wiki):
 1. `nw`: is a fab project for a sqlite version northwind (nw), for illustration and testing.
-It was built using the [QuickStart procedure](https://github.com/valhuber/fab-quickstart/wiki).
+It was built using the [QuickStart procedure](https://github.com/valhuber/fab-quick-start/wiki).
 1. `fab_quick_start_util/fab_quick_start.py` code
 
 
@@ -105,14 +105,4 @@ pip uninstall fab-quick-start
 pip install -i https://test.pypi.org/simple/ fab-quick-start
 cd nw-app
 val@valMbp nw-app % fab-quick-start --help
-```
-
-Currently failing:
-```
-(venv) val@valMbp fab-quick-start % fab-quick-start
-Traceback (most recent call last):
-  File "/Users/val/python/vscode/fab-quick-start/venv/bin/fab-quick-start", line 5, in <module>
-    from fab_quick_start_util import start
-ImportError: cannot import name 'start' from 'fab_quick_start_util' (/Users/val/python/vscode/fab-quick-start/venv/lib/python3.8/site-packages/fab_quick_start_util/__init__.py)
-(venv) val@valMbp fab-quick-start % 
 ```
