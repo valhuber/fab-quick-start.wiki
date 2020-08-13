@@ -129,6 +129,6 @@ You've now created a app with a dozen pages or so; run it like this:
 ## Deeper Dive
 So, you’ve seen how to generate a basic app.  That’s just the basic fab flow.  To discover more
 1. __Explore Samples:__ FAB contains a number of samples you can explore.  [Here are setup instructions](https://github.com/valhuber/fab-quick-start/wiki/Explore-FAB-Samples).
-1. __Explore Docs:__ the full (doc is here](https://flask-appbuilder.readthedocs.io/en/latest/).
+1. __Explore Docs:__ the full [doc is here](https://flask-appbuilder.readthedocs.io/en/latest/).
 
 
