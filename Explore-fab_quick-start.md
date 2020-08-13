@@ -92,7 +92,7 @@ This should upload to the [Pypi site](https://test.pypi.org/project/FAB-Quicksta
 
 To **re-upload:**
 1. Delete the `dist` folder (and `build`, and `.egg`)
-2. Alter the version number in `__init__`
+2. Alter the version number in `setup.py`
 ```
 deactivate
 python3 setup.py sdist bdist_wheel
