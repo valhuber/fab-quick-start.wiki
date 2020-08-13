@@ -37,10 +37,6 @@ Note: Windows Powershell requires privileges as described [here](https://docs.mi
 
 ![IDE](https://drive.google.com/uc?export=view&id=1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe)
 
-![generated page](https://drive.google.com/uc?export=view&id=1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6)
-
-https://drive.google.com/file/d/1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe/view?usp=sharing
-
 ## Generate views.py
 
 Then, in VSCode, select Launch Config: `Python: Run Current File`,
