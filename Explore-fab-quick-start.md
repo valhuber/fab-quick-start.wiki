@@ -37,7 +37,7 @@ Note: Windows Powershell requires privileges as described [here](https://docs.mi
 
 ![IDE](https://drive.google.com/uc?export=view&id=1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe)
 
-## Generate views.py
+## Generate `views.py`
 
 Then, in VSCode, select Launch Config: `Python: Run Current File`,
 for the file ```fab_quick_start.py```
