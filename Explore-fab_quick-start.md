@@ -35,6 +35,7 @@ In VSCode, you must also choose your Python Interpreter (e.g., `.\venv\bin\pytho
 
 Note: Windows Powershell requires privileges as described [here](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershel)
 
+https://drive.google.com/file/d/1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe/view?usp=sharing
 
 ## Generate views.py
 
