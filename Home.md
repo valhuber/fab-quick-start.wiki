@@ -32,7 +32,7 @@ Python3
 ## Create Sample `nw` project
 Follow the procedure below to create a new FAB project.
 
-Or, you can download the completed project by following [these instructions](https://github.com/valhuber/fab-quick-start#project-installation), and then just read on to see how it was _originally_ created.
+Or, you can download the completed project by following [these instructions](https://github.com/valhuber/fab-quick-start/wiki/Explore-fab_quick-start), and then just read on to see how it was _originally_ created.
 
 ### 1 - Create Empty Project Folder and env
 From the [FAB docs](https://www.google.com/url?q=https%3A%2F%2Fflask-appbuilder.readthedocs.io%2Fen%2Flatest%2Finstallation.html&sa=D&sntz=1&usg=AFQjCNEUW0UMxjnGD_lI2k5E1QNTHZA8bQ), this creates an empty project folder, with a `venv` for dependencies.
