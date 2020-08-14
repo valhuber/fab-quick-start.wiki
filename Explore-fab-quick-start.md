@@ -39,13 +39,13 @@ Note: Windows Powershell requires privileges as described [here](https://docs.mi
 
 ## Generate `views.py`
 
-Then, in VSCode, select Launch Config: `Python: Run Current File`,
+Then, in VSCode, select Launch Config: `fab-quick-start run`,
 for the file ```fab_quick_start.py```
 
 Or, in a terminal window:
 ```
 cd nw-app
-python ../fab_quick_start_util/fab_quick_start.py
+python ../fab_quick_start_util/fab_quick_start.py run
 ```
 
 Copy the console output over the `nw-app/app/views.py` file.
