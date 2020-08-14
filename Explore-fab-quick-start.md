@@ -39,8 +39,7 @@ Note: Windows Powershell requires privileges as described [here](https://docs.mi
 
 ## Generate `views.py`
 
-Then, in VSCode, select Launch Config: `fab-quick-start run`,
-for the file ```fab_quick_start.py```
+Then, in VSCode, select and run Launch Config: `fab-quick-start run`.
 
 Or, in a terminal window:
 ```
