@@ -77,7 +77,7 @@ You must provide model classes for SQLAlchemy.  That's a bit of work (a few doze
 ```
 cd nw-app
 pip install sqlacodegen
-sqlacodegen sqlite:///Northwind_small.sqlite
+sqlacodegen sqlite:///Northwind_small.sqlite --noviews
 ```
 Copy the console output into your `models.py` module.
 
