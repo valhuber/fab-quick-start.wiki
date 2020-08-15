@@ -68,7 +68,7 @@ Your project will look something like this:
 ![fab_quick-start project](https://drive.google.com/uc?export=view&id=1f_GutzKmhrZ_oFxiTiZ9x-lzwkdJD3cS)
 
 #### Key FAB inputs can become tedious: `models.py` and `views.py`
-FAB requires that we edit __2 key files__ to make our "empty" project interact with the database.  These can get [tedious with per-page code](https://github.com/valhuber/fab-quick-start/wiki/Tedious-per-page-code) required for _each_ table / page.
+FAB requires that we edit __2 key files__ to make our "empty" project interact with the database.  These can get [tedious due to per-page code](https://github.com/valhuber/fab-quick-start/wiki/Tedious-per-page-code) required for _each_ table / page.
 
 The following sections show how to __use generators to avoid the tedious hand creation__ of the `views.py` and the `models.py` files.
 
