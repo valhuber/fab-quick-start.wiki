@@ -73,7 +73,7 @@ FAB requires that we edit __2 key files__ to make our "empty" project interact w
 The following sections show how to __use generators to avoid the tedious hand creation__ of the `views.py` and the `models.py` files.
 
 ### 4 - Create `models.py`
-You must provide model classes for SQLAlchemy.  That's a bit of work (13 classes in this example), but we can automate this with [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw), like this:
+You must provide model classes for SQLAlchemy.  That's a bit of work (13 classes in this small example), but we can automate this with [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw), like this:
 ```
 cd nw-app
 pip install sqlacodegen
