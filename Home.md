@@ -95,7 +95,7 @@ fab-quick-start run
 Copy the console output over your `nw/nw-app/app/views.py` file.  For more information, see the [FAB Quick Start Utility docs](https://github.com/valhuber/fab-quick-start#fab-quick-start---build-viewspy).
 
 ### 6 - Create Admin
-The FAB system can create tables in your database for authenticating and authorizing users (tables such as `ab_user`, `ab_user_role`, etc).  You create these as follows:
+The FAB system can create tables in your database for authenticating and authorizing users (tables such as `ab_user`, `ab_user_role`, etc).  You create these as follows (Username: `admin`, Password: `p`):
 ```
 (venv)$ export FLASK_APP=app
 (venv)$ flask fab create-admin
