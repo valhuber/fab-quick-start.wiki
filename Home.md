@@ -35,8 +35,9 @@ Follow the procedure below to create a new FAB project.
 Or, you can download the completed project by following [these instructions](https://github.com/valhuber/fab-quick-start/wiki/Explore-fab_quick-start), and then just read on to see how it was _originally_ created.
 
 ### 1 - Create Empty Project Folder and env
-From the [FAB docs](https://www.google.com/url?q=https%3A%2F%2Fflask-appbuilder.readthedocs.io%2Fen%2Flatest%2Finstallation.html&sa=D&sntz=1&usg=AFQjCNEUW0UMxjnGD_lI2k5E1QNTHZA8bQ), this creates an empty project folder, with a `venv` for dependencies.
+First, we create an empty project folder, with a `venv` for dependencies.  
 We'll use `nw` for our project directory name.
+For more information, see the [FAB docs](https://www.google.com/url?q=https%3A%2F%2Fflask-appbuilder.readthedocs.io%2Fen%2Flatest%2Finstallation.html&sa=D&sntz=1&usg=AFQjCNEUW0UMxjnGD_lI2k5E1QNTHZA8bQ)
 ```
 mkdir nw
 cd nw
@@ -68,18 +69,19 @@ Your project will look something like this:
 ![fab_quick-start project](https://drive.google.com/uc?export=view&id=1f_GutzKmhrZ_oFxiTiZ9x-lzwkdJD3cS)
 
 #### Key FAB inputs can become tedious: `models.py` and `views.py`
-FAB requires that we edit __2 key files__ to make our "empty" project interact with the database.  These can get __tedious,__ due to per-page code required for _each_ table / page.  For more information, [see here](https://github.com/valhuber/fab-quick-start/wiki/Tedious-per-page-code)
+FAB requires that we edit __2 key files__ to make our "empty" project interact with the database.  These can get __tedious,__ due to per-page code required for _each_ table / page.  For more information, [see here](https://github.com/valhuber/fab-quick-start/wiki/Tedious-per-page-code).
 
 The following sections show how to __use generators to avoid the tedious hand creation__ of the `views.py` and the `models.py` files.
 
 ### 4 - Create `models.py`
-You must provide model classes for SQLAlchemy.  That's a bit of work (13 classes in this small example), but we can automate this with [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw), like this:
+You must provide model classes for SQLAlchemy.  That's a bit of work (13 classes in this small example), but we can automate this with __sqlacodegen__, like this:
 ```
 cd nw-app
 pip install sqlacodegen
 sqlacodegen sqlite:///Northwind_small.sqlite --noviews
 ```
 Copy the console output over your `nw/nw-app/app/models.py` module.
+For more information, see the [sqlacodegen docs](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw).
 
 ### 5 - Define `views.py`
 Finally, we need to define some pages.  That's also a bit of work to do that by hand, so let's [use __fab_quick-start__](https://github.com/valhuber/fab-quick-start#fab-quick-start---build-viewspy)
