@@ -51,7 +51,11 @@ Install FAB (and dependencies), and create a default empty FAB app:
 pip install flask-appbuilder
 flask fab create-app
 ```
-You will then be prompted for the project name and your db engine type.  With the default engine and a project named `nw-app`, you should see a structure as shown below.
+You will then be prompted for the project name and your db engine type.  When prompted:
+* Use the default engine
+* Name the project `nw-app`
+
+You should see a structure as shown below.
 
 We now have a well-formed empty project.  We now need to acquire and __configure a database__, set up SQLAlchemy ORM __`models.py`__, and define our pages with __`views.py`__.
 
