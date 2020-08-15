@@ -61,7 +61,7 @@ We now have a well-formed empty project.  We now need to acquire and __configure
 To get the database:
 1. <a id="raw-url" target="_blank" href="https://github.com/valhuber/fab-quick-start/blob/master/nw-app/Northwind_small.sqlite">Download this file</a>, a sqlite version of Northwind.
 1. Copy it to your `nw-app` folder
-1. Update your `config.py` file to denote this database name (illustrated below): `Northwind_small.sqlite`
+1. Update your `nw-app/config.py` file to denote this database name (illustrated below): `Northwind_small.sqlite`
 
 Your project will look something like this:
 
@@ -79,7 +79,7 @@ cd nw-app
 pip install sqlacodegen
 sqlacodegen sqlite:///Northwind_small.sqlite --noviews
 ```
-Copy the console output into your `nw/nw-app/app/models.py` module.
+Copy the console output over your `nw/nw-app/app/models.py` module.
 
 ### 5 - Define `views.py`
 Finally, we need to define some pages.  That's also a bit of work to do that by hand, so let's [use __fab_quick-start__](https://github.com/valhuber/fab-quick-start#fab-quick-start---build-viewspy)
@@ -89,7 +89,7 @@ to create the `views.py` file from the `app/models.py` file:
 pip install -i https://test.pypi.org/simple/ fab-quick-start
 fab-quick-start run
 ```
-Copy the console output to your `nw/nw-app/app/views.py` file.
+Copy the console output over your `nw/nw-app/app/views.py` file.
 
 ### 6 - Create Admin
 The FAB system can create tables in your database for authenticating and authorizing users (tables such as `ab_user`, `ab_user_role`, etc).  You create these as follows:
