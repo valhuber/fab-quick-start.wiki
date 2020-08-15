@@ -26,7 +26,7 @@ Python3
       * You may encounter some adventures - 
 [try these tips](https://github.com/valhuber/fab-quick-start/wiki/Mac-Python-Install-Issues)
 * __virtualenv__ - a best practice for keeping Python / libraries separate for each project.  Install as described [here](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#creating-a-virtual-environment) (basically,  `pip install virtualenv`)
-* __IDE:__ Python works with various debuggers; [here](https://github.com/valhuber/fab-quick-start/wiki/IDE-Setup) are setup instructions for two popular ones.  The screen shot below is VSCode.
+* __IDE:__ Python works with various debuggers; [here](https://github.com/valhuber/fab-quick-start/wiki/IDE-Setup) are setup instructions for two popular ones.  The screen shot below is VSCode (recommended but not required for this Quick Start).
 
 
 ## Create Sample `nw` project
