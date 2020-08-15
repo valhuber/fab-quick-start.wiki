@@ -46,11 +46,10 @@ source venv/bin/activate
 Note: You can `deactivate` this `venv`, but you must reactivate using the last command above whenever you wish to work on the project again.
 
 ### 2 - Create Empty fab Project
+Install FAB (and dependencies), and create a default empty FAB app:
 ```
-# install fab (and dependencies), and create a default empty fab app
 pip install flask-appbuilder
 flask fab create-app
-# pip freeze > requirements.txt -- lists venv dependencies, for rebuild
 ```
 You will then be prompted for the project name and your db engine type.  With the default engine and a project named `nw-app`, you should see a structure as shown below.
 
