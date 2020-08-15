@@ -86,7 +86,7 @@ For more information, see the [sqlacodegen docs](https://www.google.com/url?q=ht
 
 ### 5 - Define `views.py`
 Finally, we need to define some pages.  That's also a bit of work to do that by hand, so let's use __fab-quick-start__
-to create the `views.py` file from the `app/models.py` file:
+to create the `views.py` file from the `app/models.py` file (__hit enter__ to accept defaults when prompted:
 
 ```
 pip install -i https://test.pypi.org/simple/ fab-quick-start
