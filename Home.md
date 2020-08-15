@@ -125,7 +125,7 @@ You've now created a app with a dozen pages or so; run it like this:
 (venv)$ export FLASK_APP=app
 (venv)$ flask run
 ```
-
+Start your browser [here](http://127.0.0.1:5000/).
 
 ***
 
