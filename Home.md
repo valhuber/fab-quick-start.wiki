@@ -32,8 +32,6 @@ Python3
 ## Create Sample `nw` project
 Follow the procedure below to create a new FAB project.
 
-Or, you can download the completed project by following [these instructions](https://github.com/valhuber/fab-quick-start/wiki/Explore-fab-quick-start), and then just read on to see how it was _originally_ created.
-
 ### 1 - Create Empty Project Folder and env
 First, we create an empty project folder, with a `venv` for dependencies.  
 We'll use `nw` for our project directory name.
