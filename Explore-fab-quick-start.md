@@ -16,7 +16,7 @@ To get started, you will need:
 
 
 ## Project Installation
-Get the project:
+Get the project.  First fork it on GitHub, then clone:
 ```
 git clone https://github.com/valhuber/fab-quick-start.git
 ```
