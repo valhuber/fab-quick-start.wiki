@@ -79,17 +79,17 @@ cd nw-app
 pip install sqlacodegen
 sqlacodegen sqlite:///Northwind_small.sqlite --noviews
 ```
-Copy the console output into your `models.py` module.
+Copy the console output into your `nw/nw-app/app/models.py` module.
 
 ### 5 - Define `views.py`
 Finally, we need to define some pages.  That's also a bit of work to do that by hand, so let's [use __fab_quick-start__](https://github.com/valhuber/fab-quick-start#fab-quick-start---build-viewspy)
-to create the `views.py` file from the `models.py` file:
+to create the `views.py` file from the `app/models.py` file:
 
 ```
 pip install -i https://test.pypi.org/simple/ fab-quick-start
-fab-quick-start
+fab-quick-start run
 ```
-Copy the console output to your `nw-app/views.py` file.
+Copy the console output to your `nw/nw-app/app/views.py` file.
 
 ### 6 - Create Admin
 The FAB system can create tables in your database for authenticating and authorizing users (tables such as `ab_user`, `ab_user_role`, etc).  You create these as follows:
