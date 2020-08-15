@@ -90,9 +90,9 @@ to create the `views.py` file from the `app/models.py` file (__hit enter__ to ac
 
 ```
 pip install -i https://test.pypi.org/simple/ fab-quick-start
-fab-quick-start run
+fab-quick-start run --favorites="name description" --non_favorites="id" > app/views.py
 ```
-Copy the console output over your `nw/nw-app/app/views.py` file.  For more information, see the [FAB Quick Start Utility docs](https://github.com/valhuber/fab-quick-start#fab-quick-start---build-viewspy).
+This overwrites your `nw/nw-app/app/views.py` file.  For more information, see the [FAB Quick Start Utility docs](https://github.com/valhuber/fab-quick-start#fab-quick-start---build-viewspy).
 
 ### 6 - Create Admin
 The FAB system can create tables in your database for authenticating and authorizing users (tables such as `ab_user`, `ab_user_role`, etc).  You create these as follows (Username: `admin`, Password: `p`):
