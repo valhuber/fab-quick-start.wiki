@@ -37,7 +37,7 @@ Or, you can download the completed project by following [these instructions](htt
 ### 1 - Create Empty Project Folder and env
 First, we create an empty project folder, with a `venv` for dependencies.  
 We'll use `nw` for our project directory name.
-For more information, see the [FAB docs](https://www.google.com/url?q=https%3A%2F%2Fflask-appbuilder.readthedocs.io%2Fen%2Flatest%2Finstallation.html&sa=D&sntz=1&usg=AFQjCNEUW0UMxjnGD_lI2k5E1QNTHZA8bQ)
+For more information, see the [FAB docs](https://www.google.com/url?q=https%3A%2F%2Fflask-appbuilder.readthedocs.io%2Fen%2Flatest%2Finstallation.html&sa=D&sntz=1&usg=AFQjCNEUW0UMxjnGD_lI2k5E1QNTHZA8bQ).
 ```
 mkdir nw
 cd nw
@@ -84,14 +84,14 @@ Copy the console output over your `nw/nw-app/app/models.py` module.
 For more information, see the [sqlacodegen docs](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw).
 
 ### 5 - Define `views.py`
-Finally, we need to define some pages.  That's also a bit of work to do that by hand, so let's [use __fab_quick-start__](https://github.com/valhuber/fab-quick-start#fab-quick-start---build-viewspy)
+Finally, we need to define some pages.  That's also a bit of work to do that by hand, so let's use __fab-quick-start__
 to create the `views.py` file from the `app/models.py` file:
 
 ```
 pip install -i https://test.pypi.org/simple/ fab-quick-start
 fab-quick-start run
 ```
-Copy the console output over your `nw/nw-app/app/views.py` file.
+Copy the console output over your `nw/nw-app/app/views.py` file.  For more information, see the [FAB Quick Start Utility docs](https://github.com/valhuber/fab-quick-start#fab-quick-start---build-viewspy).
 
 ### 6 - Create Admin
 The FAB system can create tables in your database for authenticating and authorizing users (tables such as `ab_user`, `ab_user_role`, etc).  You create these as follows:
