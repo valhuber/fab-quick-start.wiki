@@ -89,7 +89,7 @@ Finally, we need to define some pages.  That's also a bit of work to do that by 
 to create the `views.py` file from the `app/models.py` file (__hit enter__ to accept defaults when prompted):
 
 ```
-pip install -i https://test.pypi.org/simple/ fab-quick-start
+pip install fab-quick-start
 fab-quick-start run --favorites="name description" --non_favorites="id" > app/views.py
 ```
 This overwrites your `nw/nw-app/app/views.py` file.  For more information, see the [FAB Quick Start Utility docs](https://github.com/valhuber/fab-quick-start#fab-quick-start---build-viewspy).
