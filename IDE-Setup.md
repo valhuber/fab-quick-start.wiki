@@ -26,6 +26,7 @@ For VSC, you almost certainly want to add this to your launch configuration:
 To make it run from terminal, you may need to update the path (```sys.path.append()```), like this:
 
 ```python
+"""
 PyCharm sets PythonPath to the root folder, VSC does not by default - imports fail
 Hence, add this to the launch config:
 "env": {"PYTHONPATH": "${workspaceFolder}:${env:PYTHONPATH}"}
