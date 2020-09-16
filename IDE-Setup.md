@@ -15,8 +15,6 @@ You can debug your own code.  Create a debug launch configuration, and select py
 You can now run the currently selected file in the debugger.
 
 #### VSCode - Possible Issues
-You may also observe module not found bugs, like this:
-
-Per this, you can fix it by setting [python.analysis.disabled](https://code.visualstudio.com/docs/python/settings-reference) to inherit-non-class.
+You may also observe module not found bugs.  Try setting [python.analysis.disabled](https://code.visualstudio.com/docs/python/settings-reference) to inherit-non-class.
 
 You may also see import errors such as ImportError: No module named xxx.  Check your launch configuration for "env": {"PYTHONPATH": "${workspaceRoot}"}:
