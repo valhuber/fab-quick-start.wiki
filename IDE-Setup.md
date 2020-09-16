@@ -24,8 +24,8 @@ For VSC, you almost certainly want to add this to your launch configuration:
 '''
 
 To make it run from terminal, you may need to update the path, like this:
-"""python
-"""
+
+'''python
 PyCharm sets PythonPath to the root folder, VSC does not by default - imports fail
 Hence, add this to the launch config:
 "env": {"PYTHONPATH": "${workspaceFolder}:${env:PYTHONPATH}"}
@@ -65,7 +65,7 @@ path_info = "Run Environment info...\n\n"\
             + "Using Python: " + sys.version + "\n\n"\
             + "At: " + str(datetime.now()) + "\n\n"
 print("\n" + path_info + "\n\n")
-"""
+'''
 You may also observe module not found bugs.  Try setting [python.analysis.disabled](https://code.visualstudio.com/docs/python/settings-reference) to inherit-non-class.
 
 You may also see import errors such as ImportError: No module named xxx.  Check your launch configuration for "env": {"PYTHONPATH": "${workspaceRoot}"}:
