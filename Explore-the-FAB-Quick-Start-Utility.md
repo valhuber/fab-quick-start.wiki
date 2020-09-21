@@ -12,7 +12,7 @@ To get started, you will need:
 
 * Python3: run the windows installer; on mac/Unix, consider [using brew](https://opensource.com/article/19/5/python-3-default-mac#what-to-do)
 * virtualenv - see [here](https://www.google.com/url?q=https%3A%2F%2Fpackaging.python.org%2Fguides%2Finstalling-using-pip-and-virtual-environments%2F%23creating-a-virtual-environment&sa=D&sntz=1&usg=AFQjCNEu-ZbYfqRMjNQ0D0DqU1mhFpDYmw)  (e.g.,  `pip install virtualenv`)
-* [VSCode](https://code.visualstudio.com) - any ide will do, though different install / generate / run instructions apply
+* [PyCharm](https://www.jetbrains.com/pycharm/download) or [VSCode](https://code.visualstudio.com) - any ide will do, though different install / generate / run instructions apply
 
 
 ## Project Installation
