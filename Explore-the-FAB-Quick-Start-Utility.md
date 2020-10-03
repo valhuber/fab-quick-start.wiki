@@ -123,3 +123,9 @@ pip install -i https://test.pypi.org/simple/ fab-quick-start
 cd nw-app
 val@valMbp nw-app % fab-quick-start --help
 ```
+
+Once you've verified it on testpypi, production deploy is:
+```
+ python3 -m twine upload --u vhuber --p ??? dist/*
+```
+
