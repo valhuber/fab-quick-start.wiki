@@ -63,7 +63,7 @@ flask run
 Login as `admin`, `p`
 
 
-## Deploy to Pypi
+## Deploy to Test Pypi
 Since ```fab-quick-start``` is normally run via the command line, we must deploy to the PyPi site.
 
 Using [this reference](https://packaging.python.org/tutorials/packaging-projects/)...
