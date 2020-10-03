@@ -62,6 +62,21 @@ flask run
 ```
 Login as `admin`, `p`
 
+## Local PyPi Install
+It's advisable to test the PyPi install process locally before using the test systems.
+We have seen many issues in Python Path not getting set.
+
+Prepare the distribution:
+```
+cd fab-quick-start
+deactivate
+python3 setup.py sdist bdist_wheel
+```
+Then, from a test project, install from the local dist (e.g., `/Users/val/python/pycharm/fab-quick-start`)
+```
+source venv/bin/activate
+pip install -e /Users/val/python/pycharm/fab-quick-start
+```
 
 ## Deploy to Test Pypi
 Since ```fab-quick-start``` is normally run via the command line, we must deploy to the PyPi site.
