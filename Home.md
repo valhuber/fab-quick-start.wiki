@@ -40,7 +40,7 @@ For more information, see the [FAB docs](https://www.google.com/url?q=https%3A%2
 mkdir nw
 cd nw
 virtualenv venv
-# windows .env\Scripts\activate
+# windows venv\Scripts\activate
 source venv/bin/activate
 ```
 Note: You can `deactivate` this `venv`, but you must reactivate using the last command above whenever you wish to work on the project again.
