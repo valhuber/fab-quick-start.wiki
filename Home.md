@@ -8,7 +8,7 @@
 1. __Ids last:__ such boring fields are not shown on lists, and at the end on other pages
 
 
-<figure><img src="../blob/master/images/generated-page.png" width="800"></figure>
+<figure><img src="../raw/master/images/generated-page.png" width="800"></figure>
 
 This is the __FAB Quick Start Guide__.  In about 10 minutes, we'll
 1. __Install__ Python and FAB, and
